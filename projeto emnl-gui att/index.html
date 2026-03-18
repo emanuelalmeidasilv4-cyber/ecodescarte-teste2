@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecodescarte | Gestão Inteligente de Resíduos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header id="navbar">
+        <div class="logo">
+            <i class="fas fa-recycle"></i> Eco<span>Descarte</span>
+        </div>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#tipos">Tipos de Lixo</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#agendamento">Agendar</a>
+        </nav>
+        <div class="header-actions">
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <span class="badge">Disponível apenas em Uberlândia - MG</span>
+            <h1>Pequenas atitudes salvam o planeta.</h1>
+            <p>Aprenda a descartar resíduos corretamente e contribua para um futuro melhor. Proteja o meio ambiente enquanto limpa seu espaço.</p>
+           
+        </div>
+    </section>
+
+    <section id="tipos" class="services">
+        <h2 class="section-title">Aprenda a Separar</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-apple-alt"></i>
+                <h3>Orgânico</h3>
+                <p>Restos de comida, folhas, cascas de frutas e alimentos.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-wine-bottle"></i>
+                <h3>Reciclável</h3>
+                <p>Papel, plástico, vidro e metal que podem ser reutilizados.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-biohazard"></i>
+                <h3>Perigoso & Hospitalar</h3>
+                <p>Pilhas, lâmpadas, produtos químicos, seringas e luvas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="services" style="background: var(--bg-alt);">
+        <h2 class="section-title">Nossas Especialidades de Coleta</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-laptop-code"></i>
+                <h3>Lixo Eletrônico</h3>
+                <p>Celulares, computadores, cabos e baterias com reciclagem segura.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-couch"></i>
+                <h3>Volumosos</h3>
+                <p>Móveis, estofados e eletrodomésticos de grande porte retirados no local.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-hard-hat"></i>
+                <h3>Resíduos de Obra</h3>
+                <p>Gestão de entulho para reformas residenciais com caçambas rastreadas.</p>
+            </div>
+        </div>
+
+  <section id="tipos" class="services">
+        <h2 class="section-title">Classificação Detalhada de Resíduos</h2>
+        <p style="text-align: center; max-width: 800px; margin: -30px auto 40px auto; opacity: 0.8;">
+            Entenda como os resíduos são classificados e o que compõe cada categoria para realizar o descarte perfeito.
+        </p>
+        
+        <div class="services-grid">
+            
+            <div class="service-card">
+                <i class="fas fa-recycle" style="color: #2e7d32;"></i>
+                <h3>Resíduos Recicláveis</h3>
+                <span class="badge" style="background: #e8f5e9; color: #2e7d32; display: inline-block; margin-bottom: 10px;">Secos / Reaproveitáveis</span>
+                <p style="font-size: 0.95rem; text-align: left;">
+                    <strong>Inclui:</strong> Papelão, jornais, garrafas PET, potes de plástico, latas de alumínio, embalagens longa vida (Tetra Pak) e vidros limpos.<br><br>
+                    <strong>Destino:</strong> Lixeiras coloridas da coleta seletiva e cooperativas de reciclagem.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <i class="fas fa-leaf" style="color: #8bc34a;"></i>
+                <h3>Lixo Orgânico</h3>
+                <span class="badge" style="background: #f1f8e9; color: #558b2f; display: inline-block; margin-bottom: 10px;">Classe II A - Não Inertes</span>
+                <p style="font-size: 0.95rem; text-align: left;">
+                    <strong>Inclui:</strong> Restos de comida, cascas de frutas e legumes, borra de café, saquinhos de chá, galhos e podas de jardim.<br><br>
+                    <strong>Destino:</strong> Compostagem doméstica (para virar adubo) ou coleta municipal comum.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <i class="fas fa-microchip" style="color: #0288d1;"></i>
+                <h3>Lixo Eletrônico (E-Waste)</h3>
+                <span class="badge" style="background: #ffffff; color: #0277bd; display: inline-block; margin-bottom: 10px;">Logística Reversa</span>
+                <p style="font-size: 0.95rem; text-align: left;">
+                    <strong>Inclui:</strong> Celulares velhos, computadores, cabos, placas de circuito, televisores, mouses e teclados.<br><br>
+                    <strong>Destino:</strong> Pontos de coleta especializados ou empresas de manufatura reversa para recuperar metais preciosos.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <i class="fas fa-skull-crossbones" style="color: #d32f2f;"></i>
+                <h3>Resíduos Perigosos</h3>
+                <span class="badge" style="background: #ffebee; color: #c62828; display: inline-block; margin-bottom: 10px;">Classe I - Alta Toxicidade</span>
+                <p style="font-size: 0.95rem; text-align: left;">
+                    <strong>Inclui:</strong> Pilhas, baterias, lâmpadas fluorescentes, restos de tintas, solventes e óleos lubrificantes.<br><br>
+                    <strong>Destino:</strong> Pontos de entrega voluntária (farmácias, supermercados) ou lojas que venderam o produto. <em>Nunca jogue no lixo comum!</em>
+                </p>
+            </div>
+
+            <div class="service-card">
+                <i class="fas fa-notes-medical" style="color: #c2185b;"></i>
+                <h3>Resíduo Hospitalar</h3>
+                <span class="badge" style="background: #fce4ec; color: #ad1457; display: inline-block; margin-bottom: 10px;">Infectantes e Químicos</span>
+                <p style="font-size: 0.95rem; text-align: left;">
+                    <strong>Inclui:</strong> Seringas, agulhas, curativos usados, luvas descartáveis e medicamentos vencidos.<br><br>
+                    <strong>Destino:</strong> Medicamentos vencidos vão para farmácias. Materiais cortantes ou infectantes requerem incineração por empresas licenciadas.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <i class="fas fa-hammer" style="color: #f57c00;"></i>
+                <h3>Entulho e Obras</h3>
+                <span class="badge" style="background: #080808; color: #e65100; display: inline-block; margin-bottom: 10px;">Classe II B - Inertes</span>
+                <p style="font-size: 0.95rem; text-align: left;">
+                    <strong>Inclui:</strong> Pedaços de tijolo, blocos de concreto, argamassa, areia, telhas e cerâmicas.<br><br>
+                    <strong>Destino:</strong> Ecopontos da prefeitura (para pequenos volumes) ou aluguel de caçambas regularizadas.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    </section>
+
+    <section id="sobre" class="faq">
+        <h2 class="section-title">Sobre o EcoDescarte</h2>
+        <div class="about-content" style="max-width: 800px; margin: auto; text-align: center; font-size: 1.1rem;">
+            <p>O Ecodescarte nasceu com um objetivo simples, mas extremamente importante: ajudar pessoas a entenderem como pequenas atitudes podem transformar o planeta.</p>
+            <br>
+            <p>Todos os dias toneladas de lixo são descartadas de maneira incorreta. Isso polui rios, destrói ecossistemas e compromete a saúde das pessoas. Acreditamos que informação gera transformação.</p>
+            <br>
+            <p>Nosso objetivo é tornar o descarte correto algo simples, acessível e natural para todos. Cada embalagem reciclada representa um passo em direção a um mundo mais limpo.</p>
+        </div>
+    </section>
+
+    <section id="agendamento" class="booking">
+
+<div class="booking-container">
+
+    <!-- FORMULÁRIO -->
+    <div class="form-container">
+        <h2>Solicitar Coleta ou Orientação</h2>
+        <p style="text-align: center; margin-bottom: 20px;">
+            Ligue para <strong>(34) 3239-2800</strong> ou faça seu agendamento online.
+        </p>
+
+        <form id="coletaForm">
+            <div class="form-group">
+                <label>Selecione o tipo de lixo para descarte</label>
+                <select id="tipoLixo" required>
+                    <option value="">Selecione uma categoria...</option>
+                    <option value="Orgânico">Lixo Orgânico</option>
+                    <option value="Reciclável">Lixo Reciclável</option>
+                    <option value="Eletrônico">Lixo Eletrônico</option>
+                    <option value="Móvel">Móveis / Volumosos</option>
+                    <option value="Entulho">Entulho de Obra</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Seu CEP (Apenas Uberlândia)</label>
+                <input type="text" id="cep" placeholder="38400-000" maxlength="9">
+                <small id="cep-error"></small>
+            </div>
+
+            <button type="submit" class="btn-submit">
+                Gerar Atendimento via WhatsApp <i class="fab fa-whatsapp"></i>
+            </button>
+        </form>
+    </div>
+
+
+    <!-- ECOPONTOS -->
+    <div class="ecopontos">
+        <h2>Locais para Descarte (Ecopontos)</h2>
+
+        <ul class="lista-ecopontos">
+
+            <li>
+                <strong>Ecoponto Daniel Fonseca</strong><br>
+                R. Itabira, 1720 – Daniel Fonseca
+            </li>
+
+            <li>
+                <strong>Ecoponto Mansour</strong><br>
+                R. Rio Corumbá, 1921 – Mansour
+            </li>
+
+            <li>
+                <strong>Ecoponto São Lucas</strong><br>
+                R. do Cientista, 11 – Jardim das Palmeiras
+            </li>
+
+            <li>
+                <strong>Ecoponto Roosevelt</strong><br>
+                Av. Olívia de Freitas Guimarães, 950 – Roosevelt
+            </li>
+
+            <li>
+                <strong>Ecoponto Morumbi</strong><br>
+                R. Mangaba, 64 – Morumbi
+            </li>
+
+            <li>
+                <strong>Ecoponto Santa Rosa</strong><br>
+                R. Ângela Alckmin Santos – Santa Rosa
+            </li>
+
+            <li>
+                <strong>Ecoponto Luizote de Freitas</strong><br>
+                R. Wilson Gonçalves de Souza – Luizote
+            </li>
+
+            <li>
+                <strong>Ecoponto São Jorge</strong><br>
+                Av. Serra do Mar, 411 – São Jorge
+            </li>
+
+            <li>
+                <strong>Ecoponto Segismundo Pereira</strong><br>
+                Av. Dr. Laerte Vieira Gonçalves, 3405- Segismundo Pereira
+            </li>
+
+            <li>
+                <strong>Descarte Eletrônicos - CODEL</strong><br>
+                R. Ituiutaba, 470 – N. Sra Aparecida
+            </li>
+
+        </ul>
+    </div>
+
+</div>
+
+</section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+// 1. Contador Animado 
+function animateValue(id, start, end, duration) {
+    let obj = document.getElementById(id);
+    let range = end - start;
+    let minTimer = 50;
+    let stepTime = Math.abs(Math.floor(duration / range));
+    stepTime = Math.max(stepTime, minTimer);
+    let startTime = new Date().getTime();
+    let endTime = startTime + duration;
+    let timer;
+    
+    function run() {
+        let now = new Date().getTime();
+        let remaining = Math.max((endTime - now) / duration, 0);
+        let value = Math.round(end - (remaining * range));
+        obj.innerHTML = value;
+        if (value == end) clearInterval(timer);
+    }
+    timer = setInterval(run, stepTime);
+}
+
+window.onload = () => {
+    animateValue("count-lixo", 0, 450, 2000);
+    animateValue("count-arvores", 0, 128, 2000);
+};
+
+// 2. Lógica do Dark Mode Persistente
+const themeToggle = document.getElementById('themeToggle');
+const body = document.body;
+
+function applyTheme(theme) {
+    if (theme === 'dark') {
+        body.setAttribute('data-theme', 'dark');
+        themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+    } else {
+        body.removeAttribute('data-theme');
+        themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+    }
+}
+
+const savedTheme = localStorage.getItem('theme') || 'light';
+applyTheme(savedTheme);
+
+themeToggle.addEventListener('click', () => {
+    const isDark = body.getAttribute('data-theme') === 'dark';
+    const newTheme = isDark ? 'light' : 'dark';
+    applyTheme(newTheme);
+    localStorage.setItem('theme', newTheme);
+});
+
+// 3. Validação de CEP e Envio de Formulário para o número oficial
+const form = document.getElementById('coletaForm');
+form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    
+    const tipo = document.getElementById('tipoLixo').value;
+    const cep = document.getElementById('cep').value;
+    const erroCep = document.getElementById('cep-error');
+    
+    if (!cep.startsWith('384')) {
+        erroCep.innerText = "No momento, atendemos apenas Uberlândia.";
+        erroCep.style.color = "red";
+        return;
+    }
+    
+    erroCep.innerText = "";
+    // Direcionando para o número (34) 3239-2800 
+    const mensagem = `Olá Ecodescarte! Gostaria de orientações ou agendamento.\nTipo de Resíduo: ${tipo}\nCEP: ${cep}`;
+    const url = `https://wa.me/553432392800?text=${encodeURIComponent(mensagem)}`;
+    
+    window.open(url, '_blank');
+});
+
+// 4. Acordeão do FAQ 
+document.querySelectorAll('.accordion-header').forEach(button => {
+    button.addEventListener('click', () => {
+        const content = button.nextElementSibling;
+        button.classList.toggle('active');
+        
+        if (button.classList.contains('active')) {
+            content.style.maxHeight = content.scrollHeight + "px";
+        } else {
+            content.style.maxHeight = 0;
+        }
+    });
+});
+
+// 5. Scroll Suave para navegação
+document.querySelectorAll('nav a').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
+        const targetElement = document.querySelector(targetId);
+        
+        window.scrollTo({
+            top: targetElement.offsetTop - 80,
+            behavior: 'smooth'
+        });
+    });
+});
